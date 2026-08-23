@@ -13,428 +13,428 @@ set_option linter.unusedVariables false
 
 /-! The magma definition -/
 @[implicit_reducible]
-def «Z3Generated [[0,0],[1,1]]» : Magma (Fin 2) where
+def «Z3Generated_102_4169» : Magma (Fin 2) where
   op := finOpTable "[[0,0],[1,1]]"
 
 /-! The facts -/
 @[equational_result]
-theorem «Facts from Z3Generated [[0,0],[1,1]]» :
+theorem «Facts from Z3Generated_102_4169» :
   ∃ (G : Type) (_ : Magma G) (_: Finite G), Facts G [102] [4169] :=
-    ⟨Fin 2, «Z3Generated [[0,0],[1,1]]», Finite.of_fintype _, by decideFin!⟩
+    ⟨Fin 2, «Z3Generated_102_4169», Finite.of_fintype _, by decideFin!⟩
 
 
 
 /-! The magma definition -/
 @[implicit_reducible]
-def «Z3Generated [[0,0],[1,1]]» : Magma (Fin 2) where
+def «Z3Generated_1062_487» : Magma (Fin 2) where
   op := finOpTable "[[0,0],[1,1]]"
 
 /-! The facts -/
 @[equational_result]
-theorem «Facts from Z3Generated [[0,0],[1,1]]» :
+theorem «Facts from Z3Generated_1062_487» :
   ∃ (G : Type) (_ : Magma G) (_: Finite G), Facts G [1062] [487] :=
-    ⟨Fin 2, «Z3Generated [[0,0],[1,1]]», Finite.of_fintype _, by decideFin!⟩
+    ⟨Fin 2, «Z3Generated_1062_487», Finite.of_fintype _, by decideFin!⟩
 
 
 
 /-! The magma definition -/
 @[implicit_reducible]
-def «Z3Generated [[0,1],[0,1]]» : Magma (Fin 2) where
+def «Z3Generated_1594_1753» : Magma (Fin 2) where
   op := finOpTable "[[0,1],[0,1]]"
 
 /-! The facts -/
 @[equational_result]
-theorem «Facts from Z3Generated [[0,1],[0,1]]» :
+theorem «Facts from Z3Generated_1594_1753» :
   ∃ (G : Type) (_ : Magma G) (_: Finite G), Facts G [1594] [1753] :=
-    ⟨Fin 2, «Z3Generated [[0,1],[0,1]]», Finite.of_fintype _, by decideFin!⟩
+    ⟨Fin 2, «Z3Generated_1594_1753», Finite.of_fintype _, by decideFin!⟩
 
 
 
 /-! The magma definition -/
 @[implicit_reducible]
-def «Z3Generated [[0,1],[0,1]]» : Magma (Fin 2) where
+def «Z3Generated_1603_2069» : Magma (Fin 2) where
   op := finOpTable "[[0,1],[0,1]]"
 
 /-! The facts -/
 @[equational_result]
-theorem «Facts from Z3Generated [[0,1],[0,1]]» :
+theorem «Facts from Z3Generated_1603_2069» :
   ∃ (G : Type) (_ : Magma G) (_: Finite G), Facts G [1603] [2069] :=
-    ⟨Fin 2, «Z3Generated [[0,1],[0,1]]», Finite.of_fintype _, by decideFin!⟩
+    ⟨Fin 2, «Z3Generated_1603_2069», Finite.of_fintype _, by decideFin!⟩
 
 
 
 /-! The magma definition -/
 @[implicit_reducible]
-def «Z3Generated [[1,0],[0,1]]» : Magma (Fin 2) where
+def «Z3Generated_1710_4314» : Magma (Fin 2) where
   op := finOpTable "[[1,0],[0,1]]"
 
 /-! The facts -/
 @[equational_result]
-theorem «Facts from Z3Generated [[1,0],[0,1]]» :
+theorem «Facts from Z3Generated_1710_4314» :
   ∃ (G : Type) (_ : Magma G) (_: Finite G), Facts G [1710] [4314] :=
-    ⟨Fin 2, «Z3Generated [[1,0],[0,1]]», Finite.of_fintype _, by decideFin!⟩
+    ⟨Fin 2, «Z3Generated_1710_4314», Finite.of_fintype _, by decideFin!⟩
 
 
 
 /-! The magma definition -/
 @[implicit_reducible]
-def «Z3Generated [[1,0],[1,0]]» : Magma (Fin 2) where
+def «Z3Generated_1853_4189» : Magma (Fin 2) where
   op := finOpTable "[[1,0],[1,0]]"
 
 /-! The facts -/
 @[equational_result]
-theorem «Facts from Z3Generated [[1,0],[1,0]]» :
+theorem «Facts from Z3Generated_1853_4189» :
   ∃ (G : Type) (_ : Magma G) (_: Finite G), Facts G [1853] [4189] :=
-    ⟨Fin 2, «Z3Generated [[1,0],[1,0]]», Finite.of_fintype _, by decideFin!⟩
+    ⟨Fin 2, «Z3Generated_1853_4189», Finite.of_fintype _, by decideFin!⟩
 
 
 
 /-! The magma definition -/
 @[implicit_reducible]
-def «Z3Generated [[0,1],[0,1]]» : Magma (Fin 2) where
+def «Z3Generated_2063_4328» : Magma (Fin 2) where
   op := finOpTable "[[0,1],[0,1]]"
 
 /-! The facts -/
 @[equational_result]
-theorem «Facts from Z3Generated [[0,1],[0,1]]» :
+theorem «Facts from Z3Generated_2063_4328» :
   ∃ (G : Type) (_ : Magma G) (_: Finite G), Facts G [2063] [4328] :=
-    ⟨Fin 2, «Z3Generated [[0,1],[0,1]]», Finite.of_fintype _, by decideFin!⟩
+    ⟨Fin 2, «Z3Generated_2063_4328», Finite.of_fintype _, by decideFin!⟩
 
 
 
 /-! The magma definition -/
 @[implicit_reducible]
-def «Z3Generated [[0,0],[1,1]]» : Magma (Fin 2) where
+def «Z3Generated_2278_3160» : Magma (Fin 2) where
   op := finOpTable "[[0,0],[1,1]]"
 
 /-! The facts -/
 @[equational_result]
-theorem «Facts from Z3Generated [[0,0],[1,1]]» :
+theorem «Facts from Z3Generated_2278_3160» :
   ∃ (G : Type) (_ : Magma G) (_: Finite G), Facts G [2278] [3160] :=
-    ⟨Fin 2, «Z3Generated [[0,0],[1,1]]», Finite.of_fintype _, by decideFin!⟩
+    ⟨Fin 2, «Z3Generated_2278_3160», Finite.of_fintype _, by decideFin!⟩
 
 
 
 /-! The magma definition -/
 @[implicit_reducible]
-def «Z3Generated [[1,0],[0,1]]» : Magma (Fin 2) where
+def «Z3Generated_2399_670» : Magma (Fin 2) where
   op := finOpTable "[[1,0],[0,1]]"
 
 /-! The facts -/
 @[equational_result]
-theorem «Facts from Z3Generated [[1,0],[0,1]]» :
+theorem «Facts from Z3Generated_2399_670» :
   ∃ (G : Type) (_ : Magma G) (_: Finite G), Facts G [2399] [670] :=
-    ⟨Fin 2, «Z3Generated [[1,0],[0,1]]», Finite.of_fintype _, by decideFin!⟩
+    ⟨Fin 2, «Z3Generated_2399_670», Finite.of_fintype _, by decideFin!⟩
 
 
 
 /-! The magma definition -/
 @[implicit_reducible]
-def «Z3Generated [[0,1],[0,1]]» : Magma (Fin 2) where
+def «Z3Generated_2567_2071» : Magma (Fin 2) where
   op := finOpTable "[[0,1],[0,1]]"
 
 /-! The facts -/
 @[equational_result]
-theorem «Facts from Z3Generated [[0,1],[0,1]]» :
+theorem «Facts from Z3Generated_2567_2071» :
   ∃ (G : Type) (_ : Magma G) (_: Finite G), Facts G [2567] [2071] :=
-    ⟨Fin 2, «Z3Generated [[0,1],[0,1]]», Finite.of_fintype _, by decideFin!⟩
+    ⟨Fin 2, «Z3Generated_2567_2071», Finite.of_fintype _, by decideFin!⟩
 
 
 
 /-! The magma definition -/
 @[implicit_reducible]
-def «Z3Generated [[0,1],[0,0]]» : Magma (Fin 2) where
+def «Z3Generated_2605_3498» : Magma (Fin 2) where
   op := finOpTable "[[0,1],[0,0]]"
 
 /-! The facts -/
 @[equational_result]
-theorem «Facts from Z3Generated [[0,1],[0,0]]» :
+theorem «Facts from Z3Generated_2605_3498» :
   ∃ (G : Type) (_ : Magma G) (_: Finite G), Facts G [2605] [3498] :=
-    ⟨Fin 2, «Z3Generated [[0,1],[0,0]]», Finite.of_fintype _, by decideFin!⟩
+    ⟨Fin 2, «Z3Generated_2605_3498», Finite.of_fintype _, by decideFin!⟩
 
 
 
 /-! The magma definition -/
 @[implicit_reducible]
-def «Z3Generated [[1,0],[0,1]]» : Magma (Fin 2) where
+def «Z3Generated_2688_1639» : Magma (Fin 2) where
   op := finOpTable "[[1,0],[0,1]]"
 
 /-! The facts -/
 @[equational_result]
-theorem «Facts from Z3Generated [[1,0],[0,1]]» :
+theorem «Facts from Z3Generated_2688_1639» :
   ∃ (G : Type) (_ : Magma G) (_: Finite G), Facts G [2688] [1639] :=
-    ⟨Fin 2, «Z3Generated [[1,0],[0,1]]», Finite.of_fintype _, by decideFin!⟩
+    ⟨Fin 2, «Z3Generated_2688_1639», Finite.of_fintype _, by decideFin!⟩
 
 
 
 /-! The magma definition -/
 @[implicit_reducible]
-def «Z3Generated [[1,0],[0,1]]» : Magma (Fin 2) where
+def «Z3Generated_2850_421» : Magma (Fin 2) where
   op := finOpTable "[[1,0],[0,1]]"
 
 /-! The facts -/
 @[equational_result]
-theorem «Facts from Z3Generated [[1,0],[0,1]]» :
+theorem «Facts from Z3Generated_2850_421» :
   ∃ (G : Type) (_ : Magma G) (_: Finite G), Facts G [2850] [421] :=
-    ⟨Fin 2, «Z3Generated [[1,0],[0,1]]», Finite.of_fintype _, by decideFin!⟩
+    ⟨Fin 2, «Z3Generated_2850_421», Finite.of_fintype _, by decideFin!⟩
 
 
 
 /-! The magma definition -/
 @[implicit_reducible]
-def «Z3Generated [[0,1],[0,1]]» : Magma (Fin 2) where
+def «Z3Generated_3102_236» : Magma (Fin 2) where
   op := finOpTable "[[0,1],[0,1]]"
 
 /-! The facts -/
 @[equational_result]
-theorem «Facts from Z3Generated [[0,1],[0,1]]» :
+theorem «Facts from Z3Generated_3102_236» :
   ∃ (G : Type) (_ : Magma G) (_: Finite G), Facts G [3102] [236] :=
-    ⟨Fin 2, «Z3Generated [[0,1],[0,1]]», Finite.of_fintype _, by decideFin!⟩
+    ⟨Fin 2, «Z3Generated_3102_236», Finite.of_fintype _, by decideFin!⟩
 
 
 
 /-! The magma definition -/
 @[implicit_reducible]
-def «Z3Generated [[0,0,1],[0,0,1],[0,0,0]]» : Magma (Fin 3) where
+def «Z3Generated_3277_4172» : Magma (Fin 3) where
   op := finOpTable "[[0,0,1],[0,0,1],[0,0,0]]"
 
 /-! The facts -/
 @[equational_result]
-theorem «Facts from Z3Generated [[0,0,1],[0,0,1],[0,0,0]]» :
+theorem «Facts from Z3Generated_3277_4172» :
   ∃ (G : Type) (_ : Magma G) (_: Finite G), Facts G [3277] [4172] :=
-    ⟨Fin 3, «Z3Generated [[0,0,1],[0,0,1],[0,0,0]]», Finite.of_fintype _, by decideFin!⟩
+    ⟨Fin 3, «Z3Generated_3277_4172», Finite.of_fintype _, by decideFin!⟩
 
 
 
 /-! The magma definition -/
 @[implicit_reducible]
-def «Z3Generated [[1,1],[1,1]]» : Magma (Fin 2) where
+def «Z3Generated_3280_1979» : Magma (Fin 2) where
   op := finOpTable "[[1,1],[1,1]]"
 
 /-! The facts -/
 @[equational_result]
-theorem «Facts from Z3Generated [[1,1],[1,1]]» :
+theorem «Facts from Z3Generated_3280_1979» :
   ∃ (G : Type) (_ : Magma G) (_: Finite G), Facts G [3280] [1979] :=
-    ⟨Fin 2, «Z3Generated [[1,1],[1,1]]», Finite.of_fintype _, by decideFin!⟩
+    ⟨Fin 2, «Z3Generated_3280_1979», Finite.of_fintype _, by decideFin!⟩
 
 
 
 /-! The magma definition -/
 @[implicit_reducible]
-def «Z3Generated [[1,1],[1,1]]» : Magma (Fin 2) where
+def «Z3Generated_3282_1132» : Magma (Fin 2) where
   op := finOpTable "[[1,1],[1,1]]"
 
 /-! The facts -/
 @[equational_result]
-theorem «Facts from Z3Generated [[1,1],[1,1]]» :
+theorem «Facts from Z3Generated_3282_1132» :
   ∃ (G : Type) (_ : Magma G) (_: Finite G), Facts G [3282] [1132] :=
-    ⟨Fin 2, «Z3Generated [[1,1],[1,1]]», Finite.of_fintype _, by decideFin!⟩
+    ⟨Fin 2, «Z3Generated_3282_1132», Finite.of_fintype _, by decideFin!⟩
 
 
 
 /-! The magma definition -/
 @[implicit_reducible]
-def «Z3Generated [[0,1],[0,1]]» : Magma (Fin 2) where
+def «Z3Generated_3319_2489» : Magma (Fin 2) where
   op := finOpTable "[[0,1],[0,1]]"
 
 /-! The facts -/
 @[equational_result]
-theorem «Facts from Z3Generated [[0,1],[0,1]]» :
+theorem «Facts from Z3Generated_3319_2489» :
   ∃ (G : Type) (_ : Magma G) (_: Finite G), Facts G [3319] [2489] :=
-    ⟨Fin 2, «Z3Generated [[0,1],[0,1]]», Finite.of_fintype _, by decideFin!⟩
+    ⟨Fin 2, «Z3Generated_3319_2489», Finite.of_fintype _, by decideFin!⟩
 
 
 
 /-! The magma definition -/
 @[implicit_reducible]
-def «Z3Generated [[1,1],[0,0]]» : Magma (Fin 2) where
+def «Z3Generated_3339_4240» : Magma (Fin 2) where
   op := finOpTable "[[1,1],[0,0]]"
 
 /-! The facts -/
 @[equational_result]
-theorem «Facts from Z3Generated [[1,1],[0,0]]» :
+theorem «Facts from Z3Generated_3339_4240» :
   ∃ (G : Type) (_ : Magma G) (_: Finite G), Facts G [3339] [4240] :=
-    ⟨Fin 2, «Z3Generated [[1,1],[0,0]]», Finite.of_fintype _, by decideFin!⟩
+    ⟨Fin 2, «Z3Generated_3339_4240», Finite.of_fintype _, by decideFin!⟩
 
 
 
 /-! The magma definition -/
 @[implicit_reducible]
-def «Z3Generated [[1,1],[1,1]]» : Magma (Fin 2) where
+def «Z3Generated_339_2408» : Magma (Fin 2) where
   op := finOpTable "[[1,1],[1,1]]"
 
 /-! The facts -/
 @[equational_result]
-theorem «Facts from Z3Generated [[1,1],[1,1]]» :
+theorem «Facts from Z3Generated_339_2408» :
   ∃ (G : Type) (_ : Magma G) (_: Finite G), Facts G [339] [2408] :=
-    ⟨Fin 2, «Z3Generated [[1,1],[1,1]]», Finite.of_fintype _, by decideFin!⟩
+    ⟨Fin 2, «Z3Generated_339_2408», Finite.of_fintype _, by decideFin!⟩
 
 
 
 /-! The magma definition -/
 @[implicit_reducible]
-def «Z3Generated [[1,1],[1,1]]» : Magma (Fin 2) where
+def «Z3Generated_3581_2651» : Magma (Fin 2) where
   op := finOpTable "[[1,1],[1,1]]"
 
 /-! The facts -/
 @[equational_result]
-theorem «Facts from Z3Generated [[1,1],[1,1]]» :
+theorem «Facts from Z3Generated_3581_2651» :
   ∃ (G : Type) (_ : Magma G) (_: Finite G), Facts G [3581] [2651] :=
-    ⟨Fin 2, «Z3Generated [[1,1],[1,1]]», Finite.of_fintype _, by decideFin!⟩
+    ⟨Fin 2, «Z3Generated_3581_2651», Finite.of_fintype _, by decideFin!⟩
 
 
 
 /-! The magma definition -/
 @[implicit_reducible]
-def «Z3Generated [[0,1],[0,1]]» : Magma (Fin 2) where
+def «Z3Generated_3680_3311» : Magma (Fin 2) where
   op := finOpTable "[[0,1],[0,1]]"
 
 /-! The facts -/
 @[equational_result]
-theorem «Facts from Z3Generated [[0,1],[0,1]]» :
+theorem «Facts from Z3Generated_3680_3311» :
   ∃ (G : Type) (_ : Magma G) (_: Finite G), Facts G [3680] [3311] :=
-    ⟨Fin 2, «Z3Generated [[0,1],[0,1]]», Finite.of_fintype _, by decideFin!⟩
+    ⟨Fin 2, «Z3Generated_3680_3311», Finite.of_fintype _, by decideFin!⟩
 
 
 
 /-! The magma definition -/
 @[implicit_reducible]
-def «Z3Generated [[0,1],[0,1]]» : Magma (Fin 2) where
+def «Z3Generated_3837_3209» : Magma (Fin 2) where
   op := finOpTable "[[0,1],[0,1]]"
 
 /-! The facts -/
 @[equational_result]
-theorem «Facts from Z3Generated [[0,1],[0,1]]» :
+theorem «Facts from Z3Generated_3837_3209» :
   ∃ (G : Type) (_ : Magma G) (_: Finite G), Facts G [3837] [3209] :=
-    ⟨Fin 2, «Z3Generated [[0,1],[0,1]]», Finite.of_fintype _, by decideFin!⟩
+    ⟨Fin 2, «Z3Generated_3837_3209», Finite.of_fintype _, by decideFin!⟩
 
 
 
 /-! The magma definition -/
 @[implicit_reducible]
-def «Z3Generated [[0,1],[1,1]]» : Magma (Fin 2) where
+def «Z3Generated_3964_2497» : Magma (Fin 2) where
   op := finOpTable "[[0,1],[1,1]]"
 
 /-! The facts -/
 @[equational_result]
-theorem «Facts from Z3Generated [[0,1],[1,1]]» :
+theorem «Facts from Z3Generated_3964_2497» :
   ∃ (G : Type) (_ : Magma G) (_: Finite G), Facts G [3964] [2497] :=
-    ⟨Fin 2, «Z3Generated [[0,1],[1,1]]», Finite.of_fintype _, by decideFin!⟩
+    ⟨Fin 2, «Z3Generated_3964_2497», Finite.of_fintype _, by decideFin!⟩
 
 
 
 /-! The magma definition -/
 @[implicit_reducible]
-def «Z3Generated [[0,1],[0,1]]» : Magma (Fin 2) where
+def «Z3Generated_4014_2744» : Magma (Fin 2) where
   op := finOpTable "[[0,1],[0,1]]"
 
 /-! The facts -/
 @[equational_result]
-theorem «Facts from Z3Generated [[0,1],[0,1]]» :
+theorem «Facts from Z3Generated_4014_2744» :
   ∃ (G : Type) (_ : Magma G) (_: Finite G), Facts G [4014] [2744] :=
-    ⟨Fin 2, «Z3Generated [[0,1],[0,1]]», Finite.of_fintype _, by decideFin!⟩
+    ⟨Fin 2, «Z3Generated_4014_2744», Finite.of_fintype _, by decideFin!⟩
 
 
 
 /-! The magma definition -/
 @[implicit_reducible]
-def «Z3Generated [[1,1],[1,1]]» : Magma (Fin 2) where
+def «Z3Generated_4015_229» : Magma (Fin 2) where
   op := finOpTable "[[1,1],[1,1]]"
 
 /-! The facts -/
 @[equational_result]
-theorem «Facts from Z3Generated [[1,1],[1,1]]» :
+theorem «Facts from Z3Generated_4015_229» :
   ∃ (G : Type) (_ : Magma G) (_: Finite G), Facts G [4015] [229] :=
-    ⟨Fin 2, «Z3Generated [[1,1],[1,1]]», Finite.of_fintype _, by decideFin!⟩
+    ⟨Fin 2, «Z3Generated_4015_229», Finite.of_fintype _, by decideFin!⟩
 
 
 
 /-! The magma definition -/
 @[implicit_reducible]
-def «Z3Generated [[1,0],[1,0]]» : Magma (Fin 2) where
+def «Z3Generated_4100_1910» : Magma (Fin 2) where
   op := finOpTable "[[1,0],[1,0]]"
 
 /-! The facts -/
 @[equational_result]
-theorem «Facts from Z3Generated [[1,0],[1,0]]» :
+theorem «Facts from Z3Generated_4100_1910» :
   ∃ (G : Type) (_ : Magma G) (_: Finite G), Facts G [4100] [1910] :=
-    ⟨Fin 2, «Z3Generated [[1,0],[1,0]]», Finite.of_fintype _, by decideFin!⟩
+    ⟨Fin 2, «Z3Generated_4100_1910», Finite.of_fintype _, by decideFin!⟩
 
 
 
 /-! The magma definition -/
 @[implicit_reducible]
-def «Z3Generated [[0,0,0],[0,0,0],[1,1,0]]» : Magma (Fin 3) where
+def «Z3Generated_4103_3389» : Magma (Fin 3) where
   op := finOpTable "[[0,0,0],[0,0,0],[1,1,0]]"
 
 /-! The facts -/
 @[equational_result]
-theorem «Facts from Z3Generated [[0,0,0],[0,0,0],[1,1,0]]» :
+theorem «Facts from Z3Generated_4103_3389» :
   ∃ (G : Type) (_ : Magma G) (_: Finite G), Facts G [4103] [3389] :=
-    ⟨Fin 3, «Z3Generated [[0,0,0],[0,0,0],[1,1,0]]», Finite.of_fintype _, by decideFin!⟩
+    ⟨Fin 3, «Z3Generated_4103_3389», Finite.of_fintype _, by decideFin!⟩
 
 
 
 /-! The magma definition -/
 @[implicit_reducible]
-def «Z3Generated [[0,0],[0,0]]» : Magma (Fin 2) where
+def «Z3Generated_4235_2140» : Magma (Fin 2) where
   op := finOpTable "[[0,0],[0,0]]"
 
 /-! The facts -/
 @[equational_result]
-theorem «Facts from Z3Generated [[0,0],[0,0]]» :
+theorem «Facts from Z3Generated_4235_2140» :
   ∃ (G : Type) (_ : Magma G) (_: Finite G), Facts G [4235] [2140] :=
-    ⟨Fin 2, «Z3Generated [[0,0],[0,0]]», Finite.of_fintype _, by decideFin!⟩
+    ⟨Fin 2, «Z3Generated_4235_2140», Finite.of_fintype _, by decideFin!⟩
 
 
 
 /-! The magma definition -/
 @[implicit_reducible]
-def «Z3Generated [[1,1],[1,1]]» : Magma (Fin 2) where
+def «Z3Generated_4247_1805» : Magma (Fin 2) where
   op := finOpTable "[[1,1],[1,1]]"
 
 /-! The facts -/
 @[equational_result]
-theorem «Facts from Z3Generated [[1,1],[1,1]]» :
+theorem «Facts from Z3Generated_4247_1805» :
   ∃ (G : Type) (_ : Magma G) (_: Finite G), Facts G [4247] [1805] :=
-    ⟨Fin 2, «Z3Generated [[1,1],[1,1]]», Finite.of_fintype _, by decideFin!⟩
+    ⟨Fin 2, «Z3Generated_4247_1805», Finite.of_fintype _, by decideFin!⟩
 
 
 
 /-! The magma definition -/
 @[implicit_reducible]
-def «Z3Generated [[1,0],[1,0]]» : Magma (Fin 2) where
+def «Z3Generated_4253_582» : Magma (Fin 2) where
   op := finOpTable "[[1,0],[1,0]]"
 
 /-! The facts -/
 @[equational_result]
-theorem «Facts from Z3Generated [[1,0],[1,0]]» :
+theorem «Facts from Z3Generated_4253_582» :
   ∃ (G : Type) (_ : Magma G) (_: Finite G), Facts G [4253] [582] :=
-    ⟨Fin 2, «Z3Generated [[1,0],[1,0]]», Finite.of_fintype _, by decideFin!⟩
+    ⟨Fin 2, «Z3Generated_4253_582», Finite.of_fintype _, by decideFin!⟩
 
 
 
 /-! The magma definition -/
 @[implicit_reducible]
-def «Z3Generated [[0,0],[1,1]]» : Magma (Fin 2) where
+def «Z3Generated_425_3954» : Magma (Fin 2) where
   op := finOpTable "[[0,0],[1,1]]"
 
 /-! The facts -/
 @[equational_result]
-theorem «Facts from Z3Generated [[0,0],[1,1]]» :
+theorem «Facts from Z3Generated_425_3954» :
   ∃ (G : Type) (_ : Magma G) (_: Finite G), Facts G [425] [3954] :=
-    ⟨Fin 2, «Z3Generated [[0,0],[1,1]]», Finite.of_fintype _, by decideFin!⟩
+    ⟨Fin 2, «Z3Generated_425_3954», Finite.of_fintype _, by decideFin!⟩
 
 
 
 /-! The magma definition -/
 @[implicit_reducible]
-def «Z3Generated [[2,1,1],[2,1,1],[1,1,1]]» : Magma (Fin 3) where
+def «Z3Generated_4528_3459» : Magma (Fin 3) where
   op := finOpTable "[[2,1,1],[2,1,1],[1,1,1]]"
 
 /-! The facts -/
 @[equational_result]
-theorem «Facts from Z3Generated [[2,1,1],[2,1,1],[1,1,1]]» :
+theorem «Facts from Z3Generated_4528_3459» :
   ∃ (G : Type) (_ : Magma G) (_: Finite G), Facts G [4528] [3459] :=
-    ⟨Fin 3, «Z3Generated [[2,1,1],[2,1,1],[1,1,1]]», Finite.of_fintype _, by decideFin!⟩
+    ⟨Fin 3, «Z3Generated_4528_3459», Finite.of_fintype _, by decideFin!⟩
 
